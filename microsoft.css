@@ -1,0 +1,147 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;600;700;800&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    font-family: Poppins, "sans-sérif";
+    box-sizing: border-box;
+}
+
+body{
+    background: conic-gradient( #fdffe2 0%, #dff9ff 33%, #fdeadf 66%, #d4fff0 100%);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+a{
+    text-decoration: none;
+    color: rgb(0, 68, 255);
+}
+
+.container{
+    height: 90%;
+    width: 500px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.connecter, .cle, .info{
+    background-color: white;
+    width: 100%;
+    box-shadow: 5px 5px 10px rgba(0,0,0,.1);
+}
+
+.connecter{
+    max-height: 380px;
+    padding: 50px;
+}
+
+.head{
+    margin-bottom: 10px;
+    display: flex;
+}
+
+.head .microsoft_img img{
+    height: 30px;
+    width: 30px;
+}
+label{
+    font-weight: 500;
+    font-size: 25px;
+    color: rgb(126, 123, 123);
+    margin-left: 10px;
+}
+
+form p{
+    font-size: 27px;
+    margin-bottom: 15px;
+}
+
+form input{
+    height: 30px;
+    font-size: 15px;
+    width: 100%;
+    border: none;
+    outline: none;
+    border-bottom: 2.25px solid gray;
+    letter-spacing: 1px;    
+}
+
+form .creer_compte{
+    margin: 20px 0 10px;
+    display: flex;
+    /* align-items: center; */
+}
+
+.creer_compte p{
+    margin-right: 5px;
+    font-size: 15px;
+}
+
+form .buttons{
+    margin: 25px 0px 0 135px;
+    padding: 0;
+    height: 40px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.buttons .retour,
+.buttons .suivant{
+    height: 100%;
+    width: 130px;
+    font-size: 15px;
+    border: none;
+    cursor: pointer;
+}
+
+.buttons .retour{
+    color: black;
+    background-color: rgb(211, 209, 209);
+}
+
+.buttons .suivant{
+    color: white;
+    background-color: rgb(24, 56, 161);
+}
+
+.cle{
+    height: 55px;
+    padding: 10px 40px;
+    display: flex;
+    align-items: center;
+}
+
+.cle i{
+    font-size: 20px;
+}
+
+.cle p{
+    margin-left: 15px;
+}
+
+.info{
+    padding: 15px 50px 30px;
+}
+
+.info .info_pers{
+    display: flex;
+    margin-top: 20px;
+    align-items: center;
+}
+
+
+.info .info_pers .img img{
+    height: 60px;
+    width: 60px;
+}
+.info .info_pers .img{
+    border-radius: 50%;
+    height: 60px;
+    width: 60px;
+    overflow: hidden;
+    margin-right: 10px;
+}

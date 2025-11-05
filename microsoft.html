@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Connectez-vous à votre compte Microsoft ...</title>
+    <link rel="stylesheet" href="microsoft.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" integrity="sha512-z3gLpd7yknf1YoNbCzqRKc4qyor8gaKU1qmn+CShxbuBusANI9QpRohGBreCFkKxLhei6S9CQXFEbbKuqLg0DA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+    <div class="container">
+
+        <!-- Se connecter ici -->
+        <div class="connecter">
+            
+            <div class="head">
+                <div id="img" class="microsoft_img">
+                    <img src="microsoft.png">
+                </div>
+                <label for="img">Microsoft</label>                
+            </div>
+
+            <form action="">
+                <p>Se connecter</p>
+                <input type="text" placeholder="E-mail, téléphone ou Identifiant Skype">
+    
+                <!-- Créer un compte s'il n'y en a pas -->
+                <div class="creer_compte">
+                    <p>Pas de compte ?</p>
+                    <a href="">Créer-en un !</a>
+                </div>
+
+                <!-- Problème d'accessibilité -->
+                <div class="non_access">
+                    <a href="">Votre compte n'est pas accessible ?</a>
+                </div> 
+    
+                <!-- les boutons RETOUR et SUIVANT -->
+                <div class="buttons">
+                    <button class="retour">Retour</button>
+                    <button class="suivant">Suivant</button>
+                </div>
+            </form>
+        </div>
+    
+        <!-- pour l'option de connexion -->
+        <div class="cle">
+            <i class="fa-solid fa-key fa-flip-horizontal"></i>
+            <p>Options de connexion</p>    
+        </div>
+    
+        <!-- info de l'utilisateur -->
+        <div class="info">
+            <p>Nous avons trouvé un compte que vous pouvez <br> utiliser ici :</p>
+            <div class="info_pers">
+                <div class="img">
+                    <img src="profil.jpg">
+                </div>
+                <div class="pers_name">
+                    <p>Colin N'SOUKPOE</p>
+                    <p>colinnsoukpoe@gmail.com</p>
+                    <p>Connecté</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
